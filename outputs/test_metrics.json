@@ -1,0 +1,8 @@
+{
+  "num_samples": 60000,
+  "latency_ms_mean": 2.6775072498073618,
+  "latency_ms_p50": 2.6007880005636252,
+  "latency_ms_p95": 3.5253989990451373,
+  "latency_ms_p99": 4.756456997711211,
+  "predictions_path": "outputs/test_predictions.jsonl"
+}

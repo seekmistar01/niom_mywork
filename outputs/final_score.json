@@ -1,0 +1,14 @@
+{
+  "samples": 60000,
+  "quality": {
+    "accuracy": 0.9322,
+    "precision": 0.9358356750970159,
+    "recall": 0.9286283362103306,
+    "f1": 0.932218075179952,
+    "roc_auc": 0.9695270910539467
+  },
+  "latency_ms_mean": 2.6775072498073618,
+  "latency_score": 0.9634110177115613,
+  "final_score": 0.9415759579394347,
+  "formula": "final_score = 0.7 * f1 + 0.3 * latency_score"
+}

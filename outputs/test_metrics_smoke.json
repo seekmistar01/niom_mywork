@@ -1,0 +1,8 @@
+{
+  "num_samples": 4,
+  "latency_ms_mean": 0.6040027510607615,
+  "latency_ms_p50": 0.4911270007141866,
+  "latency_ms_p95": 0.5064659999334253,
+  "latency_ms_p99": 0.5064659999334253,
+  "predictions_path": "outputs/test_predictions_smoke.jsonl"
+}

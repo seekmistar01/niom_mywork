@@ -1,0 +1,4 @@
+{"task_id": "task-200000-4801a36964", "label": 0, "prediction": 1, "probability": 0.5283330678939819, "confidence": 0.05666613578796387, "latency_ms": 0.9629280029912479}
+{"task_id": "task-200001-a19b7166fc", "label": 0, "prediction": 0, "probability": 0.45692068338394165, "confidence": 0.0861586332321167, "latency_ms": 0.5064659999334253}
+{"task_id": "task-200002-db09bcba7d", "label": 1, "prediction": 1, "probability": 0.5032379031181335, "confidence": 0.00647580623626709, "latency_ms": 0.4911270007141866}
+{"task_id": "task-200003-d4f6c668b1", "label": 1, "prediction": 1, "probability": 0.5192198157310486, "confidence": 0.03843963146209717, "latency_ms": 0.4554900006041862}

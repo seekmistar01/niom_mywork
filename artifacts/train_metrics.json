@@ -1,0 +1,13 @@
+{
+  "train_accuracy": 0.9378916666666667,
+  "num_samples": 120000,
+  "embedding_dim": 768,
+  "training_seconds": 278.01985557499574,
+  "model_path": "artifacts/xgb_model.json",
+  "label_map_path": "artifacts/label_map.json",
+  "valid_accuracy": 0.93185,
+  "valid_precision": 0.9328590039082072,
+  "valid_recall": 0.9307138572285543,
+  "valid_f1": 0.9317851959361393,
+  "valid_roc_auc": 0.969864123794565
+}
